@@ -12,23 +12,6 @@ I contribute to [`ko`](https://github.com/ko-build/ko) and [go-containerregistry
 
 **Most of the real good stuff is happening over in the [playground](https://github.com/imjasonh/playground).**
 
-## Talks
-
-- [Taming the Complexity Beast...](https://www.youtube.com/watch?v=VWi105l6tzs) at KubeCon NA 2025 w/ [Jon Ceanfaglione](https://github.com/chanfi0ne) and [Alex Zenla](https://github.com/azenla)
-- [From Kubernetes to Cloud Run: Chainguard's Journey](https://www.youtube.com/watch?v=2SWfcmcFjf4) on [Rawkode Academy](https://www.youtube.com/@RawkodeAcademy)
-- [The Maintainer Monologues](https://www.youtube.com/watch?v=Qf1_5rU-Fts) at KubeCon NA 2024 w/ [Sarah Christoff](https://github.com/schristoff), [Scott Rigby](https://github.com/scottrigby), [Karen Chu](https://github.com/karenhchu) and [Ryan Nowak](https://github.com/rynowak)
-- [Secure-by-Default Cloud Native Applications](https://www.youtube.com/watch?v=1yDN_kMjleM) at Cloud Native Rejekts NA Nov 2024 w/ [Jed Salazar](https://github.com/jedsalazar)
-- [Building containers without Docker](https://changelog.com/shipit/91) on the _Ship It!_ podcast in Feb 2024
-- [`ko`: The only good way to build Go containers](https://www.youtube.com/watch?v=goEjs22Ymk4) at GothamGo 2023
-- [Securing the IaC Supply Chain](https://www.youtube.com/watch?v=ieiFsrgGRto) at KubeCon NA 2022 w/ [Jesse Sanford](https://github.com/jessesanford)
-- [Registries After Dark, Part 2: Distributed Random Access Merkledags](https://www.youtube.com/watch?v=Xt_G-pUArTM) at KubeCon EU 2022 w/ [Dan Mangum](https://github.com/hasheddan)
-- [Argo and Tekton: Pushing the Boundaries of the Possible on Kubernetes](https://www.youtube.com/watch?v=iPRw_n_JV4o) at KubeCon NA 2021 w/ [Alex Collins](https://github.com/alexec)
-- [Russian Doll: Extending Containers with Nested Processes](https://www.youtube.com/watch?v=iz9_omZ0ctk) at KubeCon NA 2019 w/ [Christie Wilson](https://github.com/bobcatwilson)
-- [Build and Deploy Go applications with `ko`](https://www.youtube.com/watch?v=o5eWy-2SDtc) on CloudNative FM
-- [Introduction to Shipwright](https://www.youtube.com/watch?v=N5sVrygywZk) at cdCon 2021
-- [Origin of Shipwright](https://www.youtube.com/watch?v=t3bSnaX4-aU) on CloudNative FM
-- [What does the Continuous Delivery Foundation do?](https://www.youtube.com/watch?v=ytE-6p2jtSU) on [communitycentral.tv](https://communitycentral.tv) w/ Adam Kaplan, Andrea Frittoli, Vincent Demeester
-
 ## Blog Posts
 
 I'm trying to write more, at https://imjasonh.github.io/playground/posts/
@@ -52,3 +35,21 @@ Here are some blog posts I've written for previous employers:
 - [Chainguard enthusiastically supports donating `ko` to CNCF](https://www.chainguard.dev/unchained/chainguard-enthusiastically-supports-donating-ko-to-cncf)
 - [Transparently Immutable Tags using Sigstore's Rekor](https://www.chainguard.dev/unchained/transparently-immutable-tags-using-rekor)
 - [Shipwright: A framework for building container images on Kubernetes](https://developers.redhat.com/articles/2021/06/17/shipwright-framework-building-container-images-kubernetes)
+
+
+## Talks
+
+- [Taming the Complexity Beast...](https://www.youtube.com/watch?v=VWi105l6tzs) at KubeCon NA 2025 w/ [Jon Ceanfaglione](https://github.com/chanfi0ne) and [Alex Zenla](https://github.com/azenla)
+- [From Kubernetes to Cloud Run: Chainguard's Journey](https://www.youtube.com/watch?v=2SWfcmcFjf4) on [Rawkode Academy](https://www.youtube.com/@RawkodeAcademy)
+- [The Maintainer Monologues](https://www.youtube.com/watch?v=Qf1_5rU-Fts) at KubeCon NA 2024 w/ [Sarah Christoff](https://github.com/schristoff), [Scott Rigby](https://github.com/scottrigby), [Karen Chu](https://github.com/karenhchu) and [Ryan Nowak](https://github.com/rynowak)
+- [Secure-by-Default Cloud Native Applications](https://www.youtube.com/watch?v=1yDN_kMjleM) at Cloud Native Rejekts NA Nov 2024 w/ [Jed Salazar](https://github.com/jedsalazar)
+- [Building containers without Docker](https://changelog.com/shipit/91) on the _Ship It!_ podcast in Feb 2024
+- [`ko`: The only good way to build Go containers](https://www.youtube.com/watch?v=goEjs22Ymk4) at GothamGo 2023
+- [Securing the IaC Supply Chain](https://www.youtube.com/watch?v=ieiFsrgGRto) at KubeCon NA 2022 w/ [Jesse Sanford](https://github.com/jessesanford)
+- [Registries After Dark, Part 2: Distributed Random Access Merkledags](https://www.youtube.com/watch?v=Xt_G-pUArTM) at KubeCon EU 2022 w/ [Dan Mangum](https://github.com/hasheddan)
+- [Argo and Tekton: Pushing the Boundaries of the Possible on Kubernetes](https://www.youtube.com/watch?v=iPRw_n_JV4o) at KubeCon NA 2021 w/ [Alex Collins](https://github.com/alexec)
+- [Russian Doll: Extending Containers with Nested Processes](https://www.youtube.com/watch?v=iz9_omZ0ctk) at KubeCon NA 2019 w/ [Christie Wilson](https://github.com/bobcatwilson)
+- [Build and Deploy Go applications with `ko`](https://www.youtube.com/watch?v=o5eWy-2SDtc) on CloudNative FM
+- [Introduction to Shipwright](https://www.youtube.com/watch?v=N5sVrygywZk) at cdCon 2021
+- [Origin of Shipwright](https://www.youtube.com/watch?v=t3bSnaX4-aU) on CloudNative FM
+- [What does the Continuous Delivery Foundation do?](https://www.youtube.com/watch?v=ytE-6p2jtSU) on [communitycentral.tv](https://communitycentral.tv) w/ Adam Kaplan, Andrea Frittoli, Vincent Demeester
