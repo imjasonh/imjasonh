@@ -2,7 +2,7 @@
 
 ### (he/him)
 
-I currently work at [<img src="./cursor.png" alt="Cursor" width="26" height="26" />Cursor](https://cursor.com). 
+I currently work at [<img src="./cursor.png" alt="Cursor" width="26" height="26" />Cursor](https://cursor.com), at SpaceXSI. 
 
 Before that I worked at [<img src="./chainguard.svg" alt="Chainguard" width="26" height="20" />Chainguard](https://chainguard.dev) on infrastructure to build and deliver [Chainguard Images](https://www.chainguard.dev/chainguard-images) and [Libraries](https://www.chainguard.dev/libraries).
 
@@ -10,25 +10,7 @@ Before that I was at [<img src="./redhat.png" alt="Red Hat" width="26" height="2
 
 I contribute to [`ko`](https://github.com/ko-build/ko) and [go-containerregistry](https://github.com/google/go-containerregistry), [Wolfi](https://wolfi.dev), [Apko](https://apko.dev), [Melange](https://github.com/chainguard-dev/melange), and a number of other things.
 
-I sometimes build fun toys like:
-- [a Chrome extension to let you quickly switch to the tab making sound](https://github.com/imjasonh/chrome-sound)
-- [a container image registry that generates images on-demand](https://kontain.me)
-- [a page to show you how far away you are from every GCP datacenter](https://gcping.com)
-- [a plugin to manage GitHub PRs in Google Sheets](https://github.com/imjasonh/gh-sheets)
-- [a Google Meet plugin that shows how many hours of human time this meeting has cost](https://github.com/imjasonh/meet-ticker)
-- [a script for generating presentations with automated voiceover](https://github.com/imjasonh/marptalk)
-- [a multiplayer chess game in your terminal, over SSH](https://github.com/imjasonh/chessh)
-- [a multiplayer old school FPS in your terminal, over SSH](https://github.com/imjasonh/terminus)
-- [a Git repo that always has changes to pull](https://github.com/imjasonh/infinite-git)
-- [an experiment to use Go as a scripting language](https://github.com/imjasonh/gos)
-- [a novel way to browse Git history](https://github.com/imjasonh/gitscrub)
-
-Sometimes I make lil GitHub actions to do useful things:
-- https://github.com/imjasonh/govulncheck-action
-- https://github.com/imjasonh/apidiff-action
-- https://github.com/chainguard-dev/malcontent-action
-
-🤖 [My CLAUDE.md](https://github.com/imjasonh/imjasonh/blob/main/CLAUDE.md)
+**Most of the real good stuff is happening over in the [playground](https://github.com/imjasonh/playground).**
 
 ## Talks
 
@@ -49,7 +31,9 @@ Sometimes I make lil GitHub actions to do useful things:
 
 ## Blog Posts
 
-(I also write some things sometimes at https://articles.imjasonh.com)
+I'm trying to write more, at https://imjasonh.github.io/playground/posts/
+
+Here are some blog posts I've written for previous employers:
 
 - [This Shit is Hard: Vulnerability Scanner Integration](https://www.chainguard.dev/unchained/this-shit-is-hard-vulnerability-scanner-integration)
 - [Faster Pulls, Smarter Builds: Introducing Multi-Layer Chainguard Containers](https://www.chainguard.dev/unchained/faster-pulls-smarter-builds-introducing-multi-layer-chainguard-containers)
